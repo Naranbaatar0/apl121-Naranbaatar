@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.18">
+  <attributes>
+    <attribute name="name" value="Basketball Stats - BD1"/>
+    <attribute name="authors" value="Student"/>
+    <attribute name="about" value="Player points calculation starter flowchart"/>
+    <attribute name="saved" value="2026-12-07 17:00:00"/>
+    <attribute name="created" value="2026-12-07 17:00:00"/>
+    <attribute name="edited" value="2026-12-07 17:00:00"/>
+    <attribute name="company" value=""/>
+    <attribute name="が" value=""/>
+  </attributes>
+  <function name="Main" type="None" variable="">
+    <parameters/>
+    <body>
+      <declare name="one" type="Integer" array="False" size=""/>
+      <declare name="two" type="Integer" array="False" size=""/>
+      <declare name="three" type="Integer" array="False" size=""/>
+      <declare name="points" type="Integer" array="False" size=""/>
+      <output expression="&quot;Basketball Stats - Calculate one player's points&quot;" newline="True"/>
+      <input variable="one"/>
+      <input variable="two"/>
+      <input variable="three"/>
+      <assign variable="points" expression="one + 2 * two + 3 * three"/>
+      <output expression="&quot;Total points:&quot;" newline="False"/>
+      <output expression="points" newline="True"/>
+    </body>
+  </function>
+</flowgorithm>
